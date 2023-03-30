@@ -1,6 +1,6 @@
 # Mise en place & installation du projet
 
-// Objectifs / sommaire
+
 
 ## Création d'un compte github et rejoindre l'équipe
 
