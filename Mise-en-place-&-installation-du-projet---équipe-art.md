@@ -1,6 +1,8 @@
 # Mise en place & installation du projet
 
+[création-dun-compte-github-et-rejoindre-léquipe](#création-dun-compte-github-et-rejoindre-léquipe)
 
+[installation-des-logiciels-requis](#installation-des-logiciels-requis)
 
 ## Création d'un compte github et rejoindre l'équipe
 
